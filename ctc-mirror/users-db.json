@@ -1,0 +1,20 @@
+{
+  "users": [
+    {
+      "id": "user-5bfdec08-1392-4b47-ae2d-eb01dde1436c",
+      "username": "Kiran Dev",
+      "preferredName": "Kiran Dev",
+      "email": "kiran@codethecure.app",
+      "password": "Password123!",
+      "picture": null,
+      "hideProfileAvatar": false,
+      "avatarIllustration": null,
+      "createdAt": "2026-11-25T14:23:33.767Z"
+    }
+  ],
+  "tokens": {
+    "ctc-jwt-03fa664b-ced3-462f-a19f-c02161697355": "user-5bfdec08-1392-4b47-ae2d-eb01dde1436c"
+  },
+  "conversations": [],
+  "lastActiveUserId": "user-5bfdec08-1392-4b47-ae2d-eb01dde1436c"
+}

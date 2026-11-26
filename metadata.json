@@ -1,0 +1,6 @@
+{
+  "name": "CodeTheCure",
+  "description": "CodeTheCure helps people recently diagnosed with cancer understand medical terminology, prepare questions for their care team, and explore research in plain language. AI-powered support for your cancer journey.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

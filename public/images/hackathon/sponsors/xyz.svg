@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 220" role="img" aria-labelledby="title">
+  <title id="title">.xyz</title>
+  <path fill="#54145b" d="M100 15h235c42 0 70 28 70 69v82c0 27-22 49-49 49h-76c-14 26-39 40-68 40-35 0-61-18-73-47H56c-32 0-53-22-53-53 0-28 20-48 48-54V84c0-41 19-69 49-69Z" transform="translate(0 -15)"/>
+  <text x="57" y="145" fill="#fff" font-family="Arial, Helvetica, sans-serif" font-size="116" font-weight="800" letter-spacing="-8">.xyz</text>
+</svg>

@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" role="img" aria-label="GPC">
+  <g fill="none" stroke="#111" stroke-linecap="round" stroke-linejoin="round">
+    <!-- Laurel left -->
+    <path stroke-width="2.8" d="M120 208c-36-8-64-36-74-72-8-28-4-56 10-78"/>
+    <g stroke-width="2.2">
+      <path d="M62 70c-6 10-4 18 2 24"/>
+      <path d="M54 94c-7 9-4 18 2 24"/>
+      <path d="M50 120c-7 9-3 17 3 22"/>
+      <path d="M50 146c-6 8-2 16 4 20"/>
+      <path d="M56 170c-5 7 0 14 6 16"/>
+      <path d="M68 190c-3 5 1 10 7 12"/>
+      <path d="M86 202c-2 4 2 8 8 8"/>
+    </g>
+    <g stroke-width="1.8">
+      <path d="M64 78l-12-4"/>
+      <path d="M56 102l-14 0"/>
+      <path d="M52 128l-14 4"/>
+      <path d="M52 154l-12 8"/>
+      <path d="M60 176l-10 10"/>
+      <path d="M74 194l-6 10"/>
+      <path d="M92 204l-2 10"/>
+    </g>
+
+    <!-- Laurel right -->
+    <path stroke-width="2.8" d="M136 208c36-8 64-36 74-72 8-28 4-56-10-78"/>
+    <g stroke-width="2.2">
+      <path d="M194 70c6 10 4 18-2 24"/>
+      <path d="M202 94c7 9 4 18-2 24"/>
+      <path d="M206 120c7 9 3 17-3 22"/>
+      <path d="M206 146c6 8 2 16-4 20"/>
+      <path d="M200 170c5 7 0 14-6 16"/>
+      <path d="M188 190c3 5-1 10-7 12"/>
+      <path d="M170 202c2 4-2 8-8 8"/>
+    </g>
+    <g stroke-width="1.8">
+      <path d="M192 78l12-4"/>
+      <path d="M200 102l14 0"/>
+      <path d="M204 128l14 4"/>
+      <path d="M204 154l12 8"/>
+      <path d="M196 176l10 10"/>
+      <path d="M182 194l6 10"/>
+      <path d="M164 204l2 10"/>
+    </g>
+
+    <!-- Pentagon -->
+    <path stroke-width="6" d="M128 40 L194 88 L170 164 L86 164 L62 88 Z"/>
+
+    <!-- Globe circle -->
+    <circle cx="128" cy="112" r="42" stroke-width="3.4"/>
+    <!-- Latitude / longitude -->
+    <ellipse cx="128" cy="112" rx="18" ry="42" stroke-width="1.6"/>
+    <ellipse cx="128" cy="112" rx="32" ry="42" stroke-width="1.4" opacity="0.85"/>
+    <path stroke-width="1.6" d="M86 112h84"/>
+    <path stroke-width="1.4" d="M92 92h72M92 132h72" opacity="0.9"/>
+
+    <!-- Cardinal arrows -->
+    <path stroke-width="3" d="M128 78v18M128 128v18M100 112h18M138 112h18"/>
+    <path fill="#111" stroke="none" d="M128 72l8 12h-16z"/>
+    <path fill="#111" stroke="none" d="M128 152l8-12h-16z"/>
+    <path fill="#111" stroke="none" d="M94 112l12-8v16z"/>
+    <path fill="#111" stroke="none" d="M162 112l-12-8v16z"/>
+
+    <!-- Center pointer -->
+    <path fill="#111" stroke="none" d="M128 100l10 16h-20z"/>
+  </g>
+</svg>
